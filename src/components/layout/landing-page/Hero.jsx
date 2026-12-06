@@ -67,10 +67,10 @@ const Hero = () => {
               Book Online
             </a>
             <a
-              href="tel:+13065526150"
+              href="tel:+16397400692"
               className="flex-1 inline-flex items-center justify-center gap-2 bg-white text-deep-blue rounded-full px-7 py-4 font-semibold hover:bg-blue-muted-pri transition"
             >
-              <Phone size={18} /> +1 (306) 552-6150
+              <Phone size={18} /> +1 (639) 740-0692
             </a>
           </div>
 

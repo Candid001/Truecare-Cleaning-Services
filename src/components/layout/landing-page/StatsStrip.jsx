@@ -3,8 +3,8 @@ import React from "react";
 // Only verifiable facts here. Swap in real numbers (homes cleaned, review count,
 // years in business) as soon as you have them.
 const stats = [
+  { value: "100+", label: "Clients across the city" },
   { value: "5", label: "Specialized cleaning services" },
-  { value: "$0", label: "Hidden fees. Ever." },
   { value: "100%", label: "Satisfaction guarantee" },
   { value: "Mon–Fri", label: "8–6 · Sat–Sun 9–4, Regina & area" },
 ];

@@ -19,8 +19,8 @@ const BookingSidebar = () => (
     <div className="rounded-2xl bg-gradient-to-br from-blue-tertiary via-deep-blue to-btn-primary text-white p-6 space-y-4">
       <p className="text-[#5EE6B0] text-sm font-semibold uppercase tracking-wide">Prefer to talk?</p>
       <h3 className="text-2xl font-semibold leading-tight">Call us for a quick quote</h3>
-      <a href="tel:+13065526150" className="inline-flex items-center gap-2 bg-white text-deep-blue rounded-full px-5 py-3 font-semibold text-sm">
-        <Phone size={16} /> +1 (306) 552-6150
+      <a href="tel:+16397400692" className="inline-flex items-center gap-2 bg-white text-deep-blue rounded-full px-5 py-3 font-semibold text-sm">
+        <Phone size={16} /> +1 (639) 740-0692
       </a>
       <p className="text-white/80 text-sm">Mon–Fri 8 AM–6 PM · Sat–Sun 9 AM–4 PM</p>
     </div>

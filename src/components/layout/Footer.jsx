@@ -63,7 +63,7 @@ const Footer = () => {
 
             <ul className={`space-y-3`}>
               <p>Location: Regina, Saskatchewan</p>
-              <a href="tel:+13065526150">Phone: +1 (306) 552-6150</a>
+              <a href="tel:+16397400692">Phone: +1 (639) 740-0692</a>
               <br />
               <a href="mailto:info@truecarecleaningservices.ca">
                 Email: info@truecarecleaningservices.ca{" "}

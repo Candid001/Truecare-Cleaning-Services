@@ -28,9 +28,9 @@ const CallToAction = () => {
             </div>
             {/* Button div */}
             <div className="flex flex-row flex-wrap gap-3">
-              <a href="tel:+13065526150" className="">
+              <a href="tel:+16397400692" className="">
                 <Button
-                  text="Call Us: +1-306-552-6150"
+                  text="Call Us: +1-639-740-0692"
                   className="bg-white text-blue-sec text-sm px-4 py-3 rounded-[60px] font-medium"
                 />
               </a>

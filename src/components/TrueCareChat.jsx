@@ -14,9 +14,9 @@ const TRUECARE_KB = {
     "Clinics & Wellness Centers Cleaning",
   ],
   location: "Saskatchewan, Canada",
-  phone: "+1-306-552-6150",
+  phone: "+1-639-740-0692",
   email: "tomi@truecarecleaningservices.ca",
-  whatsapp: "13065526150",
+  whatsapp: "16397400692",
 };
 
 function getBotReply(message) {
@@ -52,13 +52,13 @@ function getBotReply(message) {
     return `We serve all of Saskatchewan, Canada 🇨🇦. Whether you're in Regina, Saskatoon, or surrounding areas — we've got you covered!`;
   }
   if (msg.match(/price|cost|how much|rate|quote|pricing/)) {
-    return "Pricing depends on the type of service, property size, and frequency. The best way to get an accurate cost is to request a free quote! You can fill out our quote form on the website or reach us directly at +1-306-552-6150.";
+    return "Pricing depends on the type of service, property size, and frequency. The best way to get an accurate cost is to request a free quote! You can fill out our quote form on the website or reach us directly at +1-639-740-0692.";
   }
   if (msg.match(/contact|phone|call|email|reach|number/)) {
     return `You can reach TrueCare at:\n📞 ${TRUECARE_KB.phone}\n📧 ${TRUECARE_KB.email}\n\nOr use the "Message Us" tab to chat directly with our team on WhatsApp!`;
   }
   if (msg.match(/book|schedule|appointment|when|availability/)) {
-    return "To book a cleaning, you can request a quote on our website and our team will get back to you with availability. You can also call us directly at +1-306-552-6150 to schedule.";
+    return "To book a cleaning, you can request a quote on our website and our team will get back to you with availability. You can also call us directly at +1-639-740-0692 to schedule.";
   }
   if (msg.match(/eco|environment|green|safe|product/)) {
     return "We use eco-friendly, non-toxic cleaning products that are safe for your family, pets, and the environment — without compromising on effectiveness. 🌿";
@@ -76,7 +76,7 @@ function getBotReply(message) {
     return "Thanks for chatting with TrueCare! Have a wonderful day. Don't hesitate to come back if you need anything. 🧹✨";
   }
 
-  return "Thanks for your message! I'm not sure I have the exact answer for that. You can:\n\n• Switch to the **Message Us** tab to chat directly with our team\n• Call us at +1-306-552-6150\n• Email tomi@truecarecleaningservices.ca\n\nWe're happy to help!";
+  return "Thanks for your message! I'm not sure I have the exact answer for that. You can:\n\n• Switch to the **Message Us** tab to chat directly with our team\n• Call us at +1-639-740-0692\n• Email tomi@truecarecleaningservices.ca\n\nWe're happy to help!";
 }
 
 const suggestedQuestions = [
@@ -238,7 +238,7 @@ export default function TrueCareChat() {
                 onClick={() => {
                   setShowBubble(false);
                   setBubbleDismissed(true);
-                  window.open("https://wa.me/13065526150", "_blank");
+                  window.open("https://wa.me/16397400692", "_blank");
                 }}
                 style={{
                   width: "100%",
@@ -715,7 +715,7 @@ export default function TrueCareChat() {
                   </div>
 
                   <a
-                    href="tel:+13065526150"
+                    href="tel:+16397400692"
                     style={{
                       width: "100%",
                       padding: "11px",
@@ -733,7 +733,7 @@ export default function TrueCareChat() {
                     }}
                   >
                     <Phone size={15} />
-                    +1-306-552-6150
+                    +1-639-740-0692
                   </a>
                 </>
               ) : (

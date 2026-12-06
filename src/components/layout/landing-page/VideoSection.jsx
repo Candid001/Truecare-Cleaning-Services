@@ -211,7 +211,7 @@ const VideoSection = () => {
         {/* Below video: stats + CTA */}
         <div style={{ marginTop: "24px", display: "flex", alignItems: "center", justifyContent: "space-between", flexWrap: "wrap", gap: "16px" }}>
           <div style={{ display: "flex", gap: "28px", flexWrap: "wrap" }}>
-            {[{ num: "500+", label: "Cleans Done" }, { num: "5★", label: "Avg Rating" }, { num: "100%", label: "Satisfaction" }].map((s) => (
+            {[{ num: "100+", label: "Clients" }, { num: "5", label: "Services" }, { num: "100%", label: "Satisfaction Guarantee" }].map((s) => (
               <div key={s.label}>
                 <div style={{ color: "#1A6BFF", fontSize: "18px", fontWeight: "800" }}>{s.num}</div>
                 <div style={{ color: "#666", fontSize: "12px", marginTop: "2px" }}>{s.label}</div>

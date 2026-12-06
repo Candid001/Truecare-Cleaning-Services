@@ -35,8 +35,8 @@ function ServicesHero({ nav, heading, desc, maxWH, maxWD, image }) {
                     <Link to="/request-a-quote" className="bg-btn-sec hover:opacity-90 transition rounded-full px-7 py-3.5 font-semibold text-sm shadow-lg">
                         Book Online in 60 Seconds
                     </Link>
-                    <a href="tel:+13065526150" className="bg-blue-tertiary/80 border border-white/30 hover:bg-blue-tertiary transition text-white rounded-full px-7 py-3.5 font-semibold text-sm inline-flex items-center gap-2">
-                        <Phone size={16} /> +1 (306) 552-6150
+                    <a href="tel:+16397400692" className="bg-blue-tertiary/80 border border-white/30 hover:bg-blue-tertiary transition text-white rounded-full px-7 py-3.5 font-semibold text-sm inline-flex items-center gap-2">
+                        <Phone size={16} /> +1 (639) 740-0692
                     </a>
                 </div>
                 <div className="flex flex-wrap justify-center gap-2 pt-2">

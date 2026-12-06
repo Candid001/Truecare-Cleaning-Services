@@ -5,7 +5,7 @@ import { Link } from "react-router-dom";
 export const FAQS = [
   {
     q: "How do I get a quote?",
-    a: "Fill in the short online request form or call us at +1 (306) 552-6150. We'll send you a clear, upfront estimate. Quotes are free and there's no pressure to book.",
+    a: "Fill in the short online request form or call us at +1 (639) 740-0692. We'll send you a clear, upfront estimate. Quotes are free and there's no pressure to book.",
   },
   {
     q: "Are there any hidden fees?",
@@ -61,8 +61,8 @@ const Faq = ({ className = "" }) => {
             Can&apos;t find what you&apos;re looking for? Our team is happy to help.
           </p>
           <div className="flex flex-wrap gap-3 pt-2">
-            <a href="tel:+13065526150" className="inline-flex items-center gap-2 bg-btn-primary text-white rounded-full px-5 py-3 text-sm font-semibold">
-              <Phone size={16} /> +1 (306) 552-6150
+            <a href="tel:+16397400692" className="inline-flex items-center gap-2 bg-btn-primary text-white rounded-full px-5 py-3 text-sm font-semibold">
+              <Phone size={16} /> +1 (639) 740-0692
             </a>
             <Link to="/request-a-quote" className="inline-flex items-center bg-btn-sec text-white rounded-full px-5 py-3 text-sm font-semibold">
               Get a Free Quote

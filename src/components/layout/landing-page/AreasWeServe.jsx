@@ -5,13 +5,9 @@ import Map from "@components/layout/about-us/Map.jsx";
 // Edit this list to match exactly where you want to take bookings.
 const areas = [
   "Regina",
-  "White City",
-  "Emerald Park",
-  "Pilot Butte",
-  "Balgonie",
-  "Lumsden",
+  "Saskatoon",
   "Moose Jaw",
-  "Surrounding Saskatchewan communities",
+  "Anywhere across Saskatchewan",
 ];
 
 const AreasWeServe = () => (
@@ -25,8 +21,7 @@ const AreasWeServe = () => (
           Proudly Cleaning Regina &amp; Surrounding Saskatchewan
         </h2>
         <p className="text-grey-pri">
-          Homes, offices, and properties across the Queen City and the communities
-          around it. Don&apos;t see your area? Give us a call. We may still be able to help.
+          Homes, offices, and properties in Regina, Saskatoon, Moose Jaw and anywhere across Saskatchewan, held to the same cleaning standard. Don&apos;t see your area? Give us a call.
         </p>
         <ul className="flex flex-wrap gap-2">
           {areas.map((a) => (
@@ -39,10 +34,10 @@ const AreasWeServe = () => (
           ))}
         </ul>
         <a
-          href="tel:+13065526150"
+          href="tel:+16397400692"
           className="inline-flex items-center gap-2 bg-btn-primary text-white rounded-full px-6 py-3 font-semibold hover:bg-deep-blue transition"
         >
-          <Phone size={17} /> +1 (306) 552-6150
+          <Phone size={17} /> +1 (639) 740-0692
         </a>
       </div>
       <div className="rounded-3xl overflow-hidden border border-blue-100 shadow-md">

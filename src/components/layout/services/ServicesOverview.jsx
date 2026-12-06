@@ -26,7 +26,7 @@ function ServicesOverview({ desc, images, services, why }) {
                         <Link to="/request-a-quote" className="bg-btn-sec text-white rounded-full px-6 py-3 font-semibold text-sm hover:opacity-90 transition">
                             Get a Free Quote
                         </Link>
-                        <a href="tel:+13065526150" className="border border-deep-blue text-deep-blue rounded-full px-6 py-3 font-semibold text-sm inline-flex items-center gap-2 hover:bg-muted-blue transition">
+                        <a href="tel:+16397400692" className="border border-deep-blue text-deep-blue rounded-full px-6 py-3 font-semibold text-sm inline-flex items-center gap-2 hover:bg-muted-blue transition">
                             <Phone size={16} /> Call Us
                         </a>
                     </div>
