@@ -1,8 +1,8 @@
 import { Phone, ClipboardList, Sparkles, Smile, ShieldCheck, Leaf, BadgeCheck, Clock } from "lucide-react";
 
 const steps = [
-  { icon: ClipboardList, title: "Send your request", text: "Takes about two minutes." },
-  { icon: Phone, title: "Get your estimate", text: "A clear, upfront quote. No hidden fees." },
+  { icon: ClipboardList, title: "Book online", text: "Pick your service and a time. Takes about two minutes." },
+  { icon: Phone, title: "We confirm", text: "A clear, upfront price. No hidden fees." },
   { icon: Sparkles, title: "We clean", text: "Our team arrives on time with everything needed." },
   { icon: Smile, title: "You relax", text: "Backed by our satisfaction guarantee." },
 ];
@@ -18,7 +18,7 @@ const BookingSidebar = () => (
   <aside className="space-y-5 lg:sticky lg:top-36 self-start">
     <div className="rounded-2xl bg-gradient-to-br from-blue-tertiary via-deep-blue to-btn-primary text-white p-6 space-y-4">
       <p className="text-[#5EE6B0] text-sm font-semibold uppercase tracking-wide">Prefer to talk?</p>
-      <h3 className="text-2xl font-semibold leading-tight">Call us for a quick quote</h3>
+      <h3 className="text-2xl font-semibold leading-tight">Call us to book or ask a question</h3>
       <a href="tel:+16397400692" className="inline-flex items-center gap-2 bg-white text-deep-blue rounded-full px-5 py-3 font-semibold text-sm">
         <Phone size={16} /> +1 (639) 740-0692
       </a>
